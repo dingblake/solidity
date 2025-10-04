@@ -12,7 +12,7 @@ contract AuctionUUPS is NFTAuction, UUPSUpgradeable {
     }
 
     function initialize() public override initializer {
-        __Ownable_init();
+        __Ownable_init(); 
         __UUPSUpgradeable_init();
         auctionCounter = 0;
         factory = msg.sender;

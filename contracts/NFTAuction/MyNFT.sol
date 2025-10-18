@@ -4,7 +4,7 @@ pragma solidity ^0.8.0;
 // 导入OpenZeppelin合约
 import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 import "@openzeppelin/contracts/access/Ownable.sol";
-import "./libraries/Counters.sol";
+import "../libraries/Counters.sol";
 
 contract MyNFT is ERC721, Ownable {
     using Counters for Counters.Counter;
@@ -12,7 +12,7 @@ contract MyNFT is ERC721, Ownable {
 
     constructor(string memory name, string memory symbol) 
         ERC721(name, symbol) 
-        Ownable(msg.sender)
+        Ownable()
     {}
 
     function mint(address to) public onlyOwner returns (uint256) {

@@ -14,7 +14,7 @@ contract AuctionFactory is Ownable {
     
     event AuctionLaunched(uint256 indexed auctionId, address auctionAddress);
 
-    constructor(address _implementation) Ownable(msg.sender) {
+    constructor(address _implementation) Ownable() {
         implementationContract = _implementation;
         auctionCount = 0;
     }

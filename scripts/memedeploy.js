@@ -6,7 +6,7 @@ async function main() {
   
    console.log("部署者地址:", deployer.address);
    
-   const balance = await hre.ethers.provider.getBalance(deployer.address);;
+   const balance = await hre.ethers.provider.getBalance(deployer.address);
    console.log("部署者余额:", hre.ethers.formatEther(balance), "ETH");
     if (balance === 0n) {
     throw new Error("账户余额不足，请先获取 Sepolia ETH");
